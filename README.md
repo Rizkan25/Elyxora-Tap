@@ -11,6 +11,7 @@
 [![Manifest V3](https://img.shields.io/badge/Manifest-V3-F59E0B?style=for-the-badge)](#arsitektur-privasi-local-first--transparansi-izin)
 [![Privasi](https://img.shields.io/badge/Privasi-100%25%20Lokal%20%7C%20Zero%20Tracking-06B6D4?style=for-the-badge)](#arsitektur-privasi-local-first--transparansi-izin)
 [![Bahasa](https://img.shields.io/badge/Bahasa-ID%20%26%20EN-6366F1?style=for-the-badge)](#10-pengalaman-dwibahasa-profil--tema-adaptif)
+[![GitHub Showcase](https://img.shields.io/badge/GitHub-Etalase%20%26%20Issues-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rizkan25/Elyxora-Tap)
 
 <!-- SLOT GAMBAR HERO (Marquee 1400x560) — File sumber: store-assets/promo-marquee-1400x560.png -->
 <p>
@@ -328,7 +329,7 @@ Tekan <kbd>S</kbd> atau klik ikon roda gigi untuk membuka panel **Pengaturan Ely
 
 Setiap masukan dari pengguna sangat membantu pengembangan **Elyxora Tap** agar semakin stabil, ringan, dan menyenangkan digunakan:
 
-- **Laporan Bug & Usulan Fitur:** Silakan sampaikan melalui tab **Issues** di halaman repositori ini atau melalui kolom **Dukungan (_Support_)** di halaman **[Chrome Web Store Elyxora Tap](https://chromewebstore.google.com/detail/kapgkenmloaeddlghjjgnapoegmhmkdf)**.
+- **Laporan Bug & Usulan Fitur:** Silakan sampaikan langsung melalui **[GitHub Issues Elyxora Tap](https://github.com/Rizkan25/Elyxora-Tap/issues)** atau melalui kolom **Dukungan (_Support_)** di halaman **[Chrome Web Store Elyxora Tap](https://chromewebstore.google.com/detail/kapgkenmloaeddlghjjgnapoegmhmkdf)**.
 - **Informasi yang Disarankan Saat Melapor:**
   1. **Versi Ekstensi** _(tertera pada tab Pengaturan → **Backup & Data**)_ dan nama/versi peramban.
   2. **Deskripsi & Langkah Kejadian** _(apa yang diklik/diubah serta tampilan yang muncul)_.
