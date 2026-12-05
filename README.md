@@ -7,7 +7,7 @@
 ### Studio Tab Baru Bento Glass — Cepat, Tenang, dan Sepenuhnya Pribadi
 
 [![Pasang di Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-Pasang%20Ekstensi-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white)](https://chromewebstore.google.com/detail/kapgkenmloaeddlghjjgnapoegmhmkdf)
-[![Versi](https://img.shields.io/badge/Versi-2026.12.3.2-10B981?style=for-the-badge)](#spesifikasi--kompatibilitas)
+[![Versi](https://img.shields.io/badge/Versi-2026.12.5.2-10B981?style=for-the-badge)](#spesifikasi--kompatibilitas)
 [![Manifest V3](https://img.shields.io/badge/Manifest-V3-F59E0B?style=for-the-badge)](#arsitektur-privasi-local-first--transparansi-izin)
 [![Privasi](https://img.shields.io/badge/Privasi-100%25%20Lokal%20%7C%20Zero%20Tracking-06B6D4?style=for-the-badge)](#arsitektur-privasi-local-first--transparansi-izin)
 [![Bahasa](https://img.shields.io/badge/Bahasa-ID%20%26%20EN-6366F1?style=for-the-badge)](#10-pengalaman-dwibahasa-profil--tema-adaptif)
@@ -127,7 +127,7 @@ Kelola seluruh situs favorit dan alur kerja harian dengan kartu bento yang adapt
   - Pengambilan favicon multi-sumber otomatis yang di-cache menjadi **Base64** agar ikon tetap muncul saat peramban offline.
   - Dukungan URL gambar kustom maupun unggahan file gambar lokal.
 - **12 Animasi Transisi Kategori (+ Opsi Tanpa Animasi):** Efek perpindahan antar grup mulai dari _Fade Up_, _Cascade Fade In_, _Coming from Left_, _Zoom In_, _Rotate_, _3D Flip_, hingga animasi ikon dinamis.
-- **Bento Glass Context Menu:** Klik kanan pada kartu pintasan, tab kategori, area kosong dasbor, atau pemutar musik untuk membuka menu konteks mengambang bermaterial kaca gelap/terang lengkap dengan akses edit, pindah grup, buka pengaturan cepat, dan penghapusan berindikator merah.
+- **Bento Glass Multi-Zone Context Menu:** Klik kanan di **berbagai zona utama antarmuka** menghadirkan aksi cepat yang relevan dengan area yang diklik—berbeda untuk kartu pintasan, tab kategori, area kosong grup pintasan, bilah navigasi, widget cuaca, jam & sapaan, bilah pencarian, pemutar audio Lo-Fi, catatan cepat, sesi fokus, hingga area wallpaper kosong—terintegrasi penuh dengan tema Terang/Gelap, dwibahasa ID/EN, penyesuaian otomatis agar tidak terpotong batas layar (_viewport_), serta tetap menjaga menu klik kanan bawaan browser di dalam kolom teks yang sedang diketik.
 - **Kustomisasi Tampilan Kartu Penuh:** Kendalikan transparansi kartu (`0%–100%`), efek _Glass Blur_, ukuran ikon (`60%–150%`), kelengkungan sudut ikon (`0–30px`), serta latar ikon/kartu dengan satu pratinjau kartu terpadu. Anda juga dapat menyembunyikan grid, tombol `+ Tambah Pintasan`, atau bar grup sesuai kebutuhan.
 
 ---
@@ -243,15 +243,15 @@ Kapsul melayang elegan di bagian bawah layar untuk menemani aktivitas kerja:
 
 Tekan <kbd>S</kbd> atau klik ikon roda gigi untuk membuka panel **Pengaturan Elyxora Tap** yang responsif di berbagai ukuran layar dan **dapat digeser (_draggable_)** dengan pembatasan area viewport otomatis:
 
-| Tab                      | Pengaturan Utama di Dalamnya                                                                                                                                                                                                                      |
-| :----------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| **1. Tampilan & Gaya**   | Mode tema, 6 palet warna aksen + hex kustom, pemilih visual 10 gaya Top Bar, 7 gaya Search Bar (+ Custom Search), opasitas modal pengaturan, dan visibilitas watermark/logo _Elyxora Tap_.                                                        |
-| **2. Latar & Wallpaper** | Pemilih mode sumber wallpaper (default/URL/file/video), 3 preset kanvas gradien, 7 tipe framing wallpaper, slider blur & overlay gelap dengan live preview, serta batas ukuran file video.                                                        |
-| **3. Pintasan & Grid**   | Jumlah kolom grid (`3–6`), opasitas kartu, toggle Glass Blur, ukuran & radius ikon, toggle latar ikon/kartu + live preview, grup bawaan, 12 efek animasi transisi grup (+ None), visibilitas elemen grid, buka di tab baru, dan konfirmasi hapus. |
-| **4. Widget & Audio**    | Gaya jam & tanggal (11 opsi + Custom Clock), ukuran jam, format 12/24 jam, detik & tanggal; ukuran & transparansi widget cuaca, lokasi manual/otomatis, unit `°C`/`°F`, prakiraan 3 hari; serta konfigurasi lengkap Pemutar Lo-Fi CC0.            |
-| **5. Profil & Umum**     | Nama sapaan pribadi, unggahan/URL foto & GIF profil lengkap dengan modal **Avatar Cropper (Geser, Zoom & Putar)**, tombol _Tes Tampilan Awal_, serta pemilihan bahasa (_Otomatis_, _Bahasa Indonesia_, _English_).                                |
-| **6. Pintasan Keyboard** | Daftar lengkap cheatsheet hotkey navigasi cepat Elyxora Tap.                                                                                                                                                                                      |
-| **7. Backup & Data**     | Indikator status penyimpanan lokal, **Export JSON**, **Import JSON** tervalidasi, **Reset Data** ke setelan pabrik, serta info versi & performa ekstensi.                                                                                         |
+| Tab                      | Pengaturan Utama di Dalamnya                                                                                                                                                                                                                                      |
+| :----------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **1. Tampilan & Gaya**   | Mode tema, 6 palet warna aksen + hex kustom, pemilih visual 10 gaya Top Bar, 7 gaya Search Bar (+ Custom Search), opasitas _backdrop_ latar belakang modal (untuk pratinjau live dasbor di belakang jendela solid), dan visibilitas watermark/logo _Elyxora Tap_. |
+| **2. Latar & Wallpaper** | Pemilih mode sumber wallpaper (default/URL/file/video), 3 preset kanvas gradien, 7 tipe framing wallpaper, slider blur & overlay gelap dengan live preview, serta batas ukuran file video.                                                                        |
+| **3. Pintasan & Grid**   | Jumlah kolom grid (`3–6`), opasitas kartu, toggle Glass Blur, ukuran & radius ikon, toggle latar ikon/kartu + live preview, grup bawaan, 12 efek animasi transisi grup (+ None), visibilitas elemen grid, buka di tab baru, dan konfirmasi hapus.                 |
+| **4. Widget & Audio**    | Gaya jam & tanggal (11 opsi + Custom Clock), ukuran jam, format 12/24 jam, detik & tanggal; ukuran & transparansi widget cuaca, lokasi manual/otomatis, unit `°C`/`°F`, prakiraan 3 hari; serta konfigurasi lengkap Pemutar Lo-Fi CC0.                            |
+| **5. Profil & Umum**     | Nama sapaan pribadi, unggahan/URL foto & GIF profil lengkap dengan modal **Avatar Cropper (Geser, Zoom & Putar)**, tombol _Tes Tampilan Awal_, serta pemilihan bahasa (_Otomatis_, _Bahasa Indonesia_, _English_).                                                |
+| **6. Pintasan Keyboard** | Daftar lengkap cheatsheet hotkey navigasi cepat Elyxora Tap.                                                                                                                                                                                                      |
+| **7. Backup & Data**     | Indikator status penyimpanan lokal, **Export JSON**, **Import JSON** tervalidasi, **Reset Data** ke setelan pabrik, serta info versi & performa ekstensi.                                                                                                         |
 
 > Setiap tab konfigurasi dilengkapi tombol **Reset Tab Ini**, **Batal**, dan **Simpan Pengaturan**; sedangkan perubahan yang belum disimpan akan dikembalikan dengan rapi saat modal ditutup. Antarmuka dasbor juga dilindungi dari seleksi teks acak saat klik/seret maupun menekan <kbd>Ctrl+A</kbd> (kecuali di kolom input dan catatan).
 
@@ -307,7 +307,7 @@ Tekan <kbd>S</kbd> atau klik ikon roda gigi untuk membuka panel **Pengaturan Ely
 | :------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Platform**         | Google Chrome & peramban berbasis Chromium (Edge, Brave, Opera, Vivaldi, Arc)                                                                          |
 | **Standar Ekstensi** | Manifest V3 (tanpa _remote code execution_)                                                                                                            |
-| **Versi Saat Ini**   | `2026.12.3.2` (CalVer)                                                                                                                                 |
+| **Versi Saat Ini**   | `2026.12.5.2` (CalVer)                                                                                                                                 |
 | **Pembaruan**        | Otomatis melalui Chrome Web Store & Service Worker MV3 cerdas (menunda restart jika pengguna sedang aktif mengetik, membuka modal, atau memutar musik) |
 | **Dukungan Bahasa**  | Bahasa Indonesia (`id`) & English (`en`)                                                                                                               |
 | **Siap Offline**     | Ya — UI inti, ikon Base64, catatan, wallpaper lokal `IndexedDB`, serta synthesizer musik ambient Web Audio tetap berfungsi saat offline                |
