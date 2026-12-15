@@ -7,7 +7,7 @@
 ### Studio Tab Baru Bento Glass — Cepat, Tenang, dan Sepenuhnya Pribadi
 
 [![Pasang di Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-Pasang%20Ekstensi-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white)](https://chromewebstore.google.com/detail/kapgkenmloaeddlghjjgnapoegmhmkdf)
-[![Versi](https://img.shields.io/badge/Versi-2026.12.14.1-10B981?style=for-the-badge)](#spesifikasi--kompatibilitas)
+[![Versi](https://img.shields.io/badge/Versi-2026.12.15.2-10B981?style=for-the-badge)](#spesifikasi--kompatibilitas)
 [![Manifest V3](https://img.shields.io/badge/Manifest-V3-F59E0B?style=for-the-badge)](#arsitektur-privasi-local-first--transparansi-izin)
 [![Privasi](https://img.shields.io/badge/Privasi-100%25%20Lokal%20%7C%20Zero%20Tracking-06B6D4?style=for-the-badge)](#arsitektur-privasi-local-first--transparansi-izin)
 [![Bahasa](https://img.shields.io/badge/Bahasa-ID%20%26%20EN-6366F1?style=for-the-badge)](#10-pengalaman-dwibahasa-profil--tema-adaptif)
@@ -177,9 +177,9 @@ Bilah navigasi atas **Elyxora Tap** menampung kapsul mode kerja (_Pintasan_, _Ze
 
 - **Minimal Zen Mode:** Menyembunyikan grid pintasan, tab grup, dan widget sekunder untuk memberi ruang bernapas di atas wallpaper pilihan, sementara jam digital dan bilah pencarian tetap tersedia untuk akses cepat.
 - **Bento Glass Focus Studio (Pomodoro):**
-  - Cincin progres melingkar responsif dengan indikator warna per fase, pelacak **4 putaran siklus**, ringkasan jumlah sesi fokus harian, serta kolom **target tugas aktif** (dengan kutipan motivasi otomatis saat kosong).
-  - Pemisahan rapi pilihan durasi **Fokus** (15, 25, dan 45 menit) serta **Istirahat** (5 menit pendek dan 15 menit panjang), pengisian menit kustom dengan mengklik langsung angka hitung mundur, serta tombol lewati fase.
-  - Dilengkapi opsi **Lanjut Otomatis**, nada alarm lembut saat fase selesai, tampilan sisa waktu di judul tab browser, **Sinkron Lo-Fi** otomatis, serta **mode kartu mini melayang** di sudut layar saat mengakses dasbor.
+  - Alur fase berurutan sesuai metode Pomodoro standar: selalu mulai dari **Fokus**, membuka **Istirahat Pendek** setelah fokus tuntas penuh, serta membuka **Istirahat Panjang** saat seluruh putaran siklus terpenuhi lengkap dengan perkiraan waktu selesai siklus.
+  - Cincin progres melingkar dengan nuansa warna berbeda per fase, target putaran kustom (`1–10` putaran, bawaan `4`), statistik sesi selesai hari ini, serta kolom **target tugas aktif** (kutipan motivasi tampil otomatis saat target kosong).
+  - Pengaturan durasi **Fokus** dan **Istirahat Pendek/Panjang** terpisah, pengisian menit kustom dengan mengklik langsung angka hitung mundur, serta popover opsi ringkas untuk target putaran, **Lanjut Otomatis**, alarm lembut, **Sinkron Lo-Fi**, sisa waktu pada judul tab browser, dan **mode kartu mini melayang** di sudut layar.
 - **Quick Notes Scratchpad (Floating Popover):**
   - Muncul ringkas tepat di bawah tombol **Notes** tanpa menggelapkan layar, sehingga dasbor tetap dapat dilihat dan diakses.
   - Dilengkapi **auto-save instan**, penghitung **karakter dan kata**, tombol **Salin** satu klik ke clipboard, serta tombol **Bersihkan** dengan konfirmasi.
@@ -306,7 +306,7 @@ Tekan <kbd>S</kbd> atau klik ikon roda gigi untuk membuka panel **Pengaturan Ely
 | :------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Platform**         | Google Chrome & peramban berbasis Chromium (Edge, Brave, Opera, Vivaldi, Arc)                                                                          |
 | **Standar Ekstensi** | Manifest V3 (tanpa _remote code execution_)                                                                                                            |
-| **Versi Saat Ini**   | `2026.12.14.1` (CalVer)                                                                                                                                |
+| **Versi Saat Ini**   | `2026.12.15.2` (CalVer)                                                                                                                                |
 | **Pembaruan**        | Otomatis melalui Chrome Web Store & Service Worker MV3 cerdas (menunda restart jika pengguna sedang aktif mengetik, membuka modal, atau memutar musik) |
 | **Dukungan Bahasa**  | Bahasa Indonesia (`id`) & English (`en`)                                                                                                               |
 | **Siap Offline**     | Ya — UI inti, ikon Base64, catatan, wallpaper lokal `IndexedDB`, serta synthesizer musik ambient Web Audio tetap berfungsi saat offline                |
