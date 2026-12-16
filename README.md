@@ -15,10 +15,12 @@
 
 <!-- SLOT GAMBAR HERO (Marquee 1400x560) — File sumber: store-assets/promo-marquee-1400x560.png -->
 <p>
-  <img src="https://i.ibb.co/Xk5nRzC1/promo-marquee-1400x560.png" alt="Pratinjau Utama Studio Tab Baru Elyxora Tap" width="100%" />
+  <a href="https://www.youtube.com/watch?v=K8CJ6LSZ_EE">
+    <img src="https://i.ibb.co.com/Xk5nRzC1/promo-marquee-1400x560.png" alt="Pratinjau Utama Studio Tab Baru Elyxora Tap — Tonton Video Promo di YouTube" width="100%" />
+  </a>
 </p>
 
-**[Pasang Elyxora Tap Gratis di Chrome Web Store →](https://chromewebstore.google.com/detail/kapgkenmloaeddlghjjgnapoegmhmkdf)**
+**[▶ Tonton Video Promo Resmi di YouTube](https://www.youtube.com/watch?v=K8CJ6LSZ_EE)** · **[Pasang Elyxora Tap Gratis di Chrome Web Store →](https://chromewebstore.google.com/detail/kapgkenmloaeddlghjjgnapoegmhmkdf)**
 
 </div>
 
