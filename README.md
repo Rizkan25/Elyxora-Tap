@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://i.ibb.co/6J4606RP/Icon-Chrome-Web-Store.png" alt="Logo Elyxora Tap" width="92" />
+<img src="https://i.ibb.co.com/vCZkds2n/Icon-Chrome-Web-Store.png" alt="Logo Elyxora Tap" width="92" />
 
 # Elyxora Tap
 
@@ -11,12 +11,10 @@
 [![Manifest V3](https://img.shields.io/badge/Manifest-V3-F59E0B?style=for-the-badge)](#arsitektur-privasi-local-first--transparansi-izin)
 [![Privasi](https://img.shields.io/badge/Privasi-100%25%20Lokal%20%7C%20Zero%20Tracking-06B6D4?style=for-the-badge)](#arsitektur-privasi-local-first--transparansi-izin)
 [![Bahasa](https://img.shields.io/badge/Bahasa-ID%20%26%20EN-6366F1?style=for-the-badge)](#10-pengalaman-dwibahasa-profil--tema-adaptif)
-[![GitHub Showcase](https://img.shields.io/badge/GitHub-Etalase%20%26%20Issues-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rizkan25/Elyxora-Tap)
 
-<!-- SLOT GAMBAR HERO (Marquee 1400x560) — File sumber: store-assets/promo-marquee-1400x560.png -->
 <p>
   <a href="https://www.youtube.com/watch?v=K8CJ6LSZ_EE">
-    <img src="https://i.ibb.co.com/Xk5nRzC1/promo-marquee-1400x560.png" alt="Pratinjau Utama Studio Tab Baru Elyxora Tap — Tonton Video Promo di YouTube" width="100%" />
+    <img src="https://i.ibb.co.com/tw5nmqnL/promo-marquee-1400x560.png" alt="Pratinjau Utama Studio Tab Baru Elyxora Tap — Tonton Video Promo di YouTube" width="100%" />
   </a>
 </p>
 
@@ -28,14 +26,14 @@
 
 Setiap tab baru yang Anda buka menentukan fokus kerja Anda berikutnya. **Elyxora Tap** menggantikan halaman Tab Baru bawaan peramban yang datar menjadi sebuah **ruang kerja produktivitas Bento Glass** yang responsif, ringan, dan dirancang dengan akselerasi perangkat keras GPU—memadukan pintasan visual berkategori, bilah pencarian multi-mesin, jam telemetri digital, cuaca lokal senyap, catatan kilat, mode fokus Pomodoro, pemutar musik Lo-Fi bebas royalti, serta dukungan wallpaper video hingga 4K dalam satu layar yang rapi.
 
-> **Halaman Resmi Produk & Panduan Pengguna:** Repositori ini berfungsi sebagai etalase fitur, panduan penggunaan, serta pusat masukan pengguna. Ekstensi didistribusikan secara resmi dan terverifikasi melalui **Chrome Web Store**.
+> **Halaman Resmi Produk & Panduan Pengguna:** Halaman ini berfungsi sebagai etalase fitur, panduan penggunaan, serta pusat informasi pengguna. Ekstensi didistribusikan secara resmi dan terverifikasi melalui **Chrome Web Store**.
 
 ---
 
 ## Daftar Isi
 
 - [Mengapa Elyxora Tap?](#mengapa-elyxora-tap)
-- [Galeri Tampilan & Slot Aset Showcase](#galeri-tampilan--slot-aset-showcase)
+- [Galeri Tampilan & Pratinjau Fitur](#galeri-tampilan--pratinjau-fitur)
 - [Panduan Fitur Lengkap](#panduan-fitur-lengkap)
   - [1. Pintasan Visual Bento Grid & Manajemen Kategori](#1-pintasan-visual-bento-grid--manajemen-kategori)
   - [2. 10 Gaya Top Bar & Pull-Tab yang Selaras](#2-10-gaya-top-bar--pull-tab-yang-selaras)
@@ -67,51 +65,29 @@ Setiap tab baru yang Anda buka menentukan fokus kerja Anda berikutnya. **Elyxora
 
 ---
 
-## Galeri Tampilan & Slot Aset Showcase
+## Galeri Tampilan & Pratinjau Fitur
 
-Seluruh slot gambar di bawah ini telah disesuaikan dengan paket aset grafis resmi di folder `store-assets/` (`1280×800` px berstandar 24-bit RGB).
+Berikut pratinjau antarmuka **Elyxora Tap** (`1280×800` px) yang memperlihatkan tata letak dasbor, gaya bilah navigasi, mode produktivitas, adaptasi tema, serta studio pengaturan lengkap:
 
-|                                                                       1. Dashboard Utama & Grid Pintasan Bento                                                                        |                                                                         2. 10 Gaya Top Bar & Pull-Tab Adaptif                                                                         |
-| :-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
-| <!-- SLOT 01 (ID): store-assets/localized-id/01-dashboard-utama.png --> <img src="https://i.ibb.co/wNfyzRWb/01-dashboard-utama.png" alt="Dashboard Utama Elyxora Tap" width="100%" /> | <!-- SLOT 02 (ID): store-assets/localized-id/02-gaya-topbar.png --> <img src="https://i.ibb.co/KjF4DJPg/02-gaya-topbar.png" alt="Pilihan 10 Gaya Top Bar Elyxora Tap" width="100%" /> |
-|              _Tampilan utama berisi jam telemetri, kolom cari multi-mesin dengan ikon Google resmi, grid pintasan Bento (`250×85 px`), kapsul cuaca, dan pemutar Lo-Fi._              |          _Koleksi gaya bilah navigasi (Border Tracer, Cyberpunk Neon, Floating Island, Neumorphism) lengkap dengan pull-tab terlipat, Zen Mode, dan dropdown overflow grup._          |
+|                                                           1. Dashboard Utama & Grid Pintasan Bento                                                           |                                                                2. 10 Gaya Top Bar & Pull-Tab Adaptif                                                                |
+| :----------------------------------------------------------------------------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------------------------------------------------------------------------------: |
+|                      <img src="https://i.ibb.co.com/xKC4dGvd/01-dashboard-utama.png" alt="Dashboard Utama Elyxora Tap" width="100%" />                       |                        <img src="https://i.ibb.co.com/9Hk8Vbvq/02-gaya-topbar.png" alt="Pilihan 10 Gaya Top Bar Elyxora Tap" width="100%" />                        |
+| _Tampilan utama berisi jam telemetri, kolom cari multi-mesin dengan ikon Google resmi, grid pintasan Bento 5 kolom bawaan, kapsul cuaca, dan pemutar Lo-Fi._ | _Koleksi gaya bilah navigasi (Border Tracer, Cyberpunk Neon, Floating Island, Neumorphism) lengkap dengan pull-tab terlipat, Zen Mode, dan dropdown overflow grup._ |
 
-|                                                                       3. Mode Fokus, Zen Mode & Quick Notes                                                                        |                                                                                 4. Tema Terang, Tema Gelap & Cuaca Lokal                                                                                 |
-| :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
-| <!-- SLOT 03 (ID): store-assets/localized-id/03-mode-fokus.png --> <img src="https://i.ibb.co/DDM52Dsj/03-mode-fokus.png" alt="Suite Mode Fokus dan Catatan Kilat" width="100%" /> | <!-- SLOT 04 (ID): store-assets/localized-id/04-tema-terang-gelap.png --> <img src="https://i.ibb.co/QFTYD2yf/04-tema-terang-gelap.png" alt="Tema Terang dan Gelap dengan Popover Cuaca" width="100%" /> |
-|               _Sesi Fokus Pomodoro bercincin progres bercahaya, target tugas, siklus kustom, kartu mini melayang, pemutar Lo-Fi CC0, serta catatan kilat auto-save._               |                                 *Kontras adaptif di Mode Terang (*Light Glass*) maupun Mode Gelap (*Obsidian*), lengkap dengan floating popover prakiraan cuaca 3 hari.*                                 |
+|                                                            3. Mode Fokus, Zen Mode & Quick Notes                                                             |                                                      4. Tema Terang, Tema Gelap & Cuaca Lokal                                                       |
+| :----------------------------------------------------------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------------------------------------------------------------: |
+|                      <img src="https://i.ibb.co.com/KZKYRFc/03-mode-fokus.png" alt="Suite Mode Fokus dan Catatan Kilat" width="100%" />                      |         <img src="https://i.ibb.co.com/ksMp0L78/04-tema-terang-gelap.png" alt="Tema Terang dan Gelap dengan Popover Cuaca" width="100%" />          |
+| _Sesi Fokus Pomodoro bercincin progres bercahaya penuh, target tugas, siklus kustom, kartu mini melayang, pemutar Lo-Fi CC0, serta catatan kilat auto-save._ | *Kontras adaptif di Mode Terang (*Light Glass*) maupun Mode Gelap (*Obsidian*), lengkap dengan kapsul cuaca dan floating popover prakiraan 3 hari.* |
 
 <div align="center">
 
 #### 5. Studio Pengaturan 7 Tab & Privasi Lokal
 
-<!-- SLOT 05 (ID): store-assets/localized-id/05-kustomisasi-penuh.png -->
-<img src="https://i.ibb.co/KcDRsTDq/05-kustomisasi-penuh.png" alt="Studio Pengaturan Kustomisasi Penuh dan Privasi" width="84%" />
+<img src="https://i.ibb.co.com/3mYLBmGk/05-kustomisasi-penuh.png" alt="Studio Pengaturan Kustomisasi Penuh dan Privasi" width="84%" />
 
 _Panel Bento Settings 7 tab dengan kontrol opasitas latar belakang modal (pratinjau langsung di belakang dialog solid), menu klik kanan kontekstual, dan backup JSON lokal._
 
 </div>
-
-<details>
-<summary><strong>Referensi Lengkap Paket Aset Visual di Folder <code>store-assets/</code> (13 File Terpasang)</strong></summary>
-
-| File di `store-assets/`                              | Ukuran / Resolusi | Kegunaan & Pratinjau ImgBB                                                                                 |
-| :--------------------------------------------------- | :---------------- | :--------------------------------------------------------------------------------------------------------- |
-| `store-assets/promo-marquee-1400x560.png`            | `1400×560` px     | [Banner Hero / Marquee](https://i.ibb.co/Xk5nRzC1/promo-marquee-1400x560.png)                              |
-| `store-assets/promo-small-440x280.png`               | `440×280` px      | [Kartu Promosi Ringkas](https://i.ibb.co/cXKLQt14/promo-small-440x280.png)                                 |
-| `store-assets/Icon Chrome Web Store.png`             | `128×128` px      | [Ikon Logo Resmi](https://i.ibb.co/6J4606RP/Icon-Chrome-Web-Store.png)                                     |
-| `store-assets/localized-id/01-dashboard-utama.png`   | `1280×800` px     | [Showcase #1 (ID): Dashboard Utama](https://i.ibb.co/wNfyzRWb/01-dashboard-utama.png)                      |
-| `store-assets/localized-id/02-gaya-topbar.png`       | `1280×800` px     | [Showcase #2 (ID): 10 Gaya Top Bar](https://i.ibb.co/KjF4DJPg/02-gaya-topbar.png)                          |
-| `store-assets/localized-id/03-mode-fokus.png`        | `1280×800` px     | [Showcase #3 (ID): Mode Fokus & Produktivitas](https://i.ibb.co/DDM52Dsj/03-mode-fokus.png)                |
-| `store-assets/localized-id/04-tema-terang-gelap.png` | `1280×800` px     | [Showcase #4 (ID): Tema Terang & Gelap](https://i.ibb.co/QFTYD2yf/04-tema-terang-gelap.png)                |
-| `store-assets/localized-id/05-kustomisasi-penuh.png` | `1280×800` px     | [Showcase #5 (ID): Studio Pengaturan & Privasi](https://i.ibb.co/KcDRsTDq/05-kustomisasi-penuh.png)        |
-| `store-assets/global/01-hero-dashboard.png`          | `1280×800` px     | [Showcase #1 (Global EN): Hero Dashboard](https://i.ibb.co/vCvKYRRL/01-hero-dashboard.png)                 |
-| `store-assets/global/02-topbar-styles.png`           | `1280×800` px     | [Showcase #2 (Global EN): 10 Top Bar Styles](https://i.ibb.co/fP11WZ4/02-topbar-styles.png)                |
-| `store-assets/global/03-productivity-suite.png`      | `1280×800` px     | [Showcase #3 (Global EN): Productivity Suite](https://i.ibb.co/5gQb1YJy/03-productivity-suite.png)         |
-| `store-assets/global/04-light-dark-themes.png`       | `1280×800` px     | [Showcase #4 (Global EN): Light & Dark Themes](https://i.ibb.co/RTcVsmLp/04-light-dark-themes.png)         |
-| `store-assets/global/05-customization-privacy.png`   | `1280×800` px     | [Showcase #5 (Global EN): Customization & Privacy](https://i.ibb.co/hx0XwS0c/05-customization-privacy.png) |
-
-</details>
 
 ---
 
@@ -330,7 +306,7 @@ Tekan <kbd>S</kbd> atau klik ikon roda gigi untuk membuka panel **Pengaturan Ely
 
 Setiap masukan dari pengguna sangat membantu pengembangan **Elyxora Tap** agar semakin stabil, ringan, dan menyenangkan digunakan:
 
-- **Laporan Bug & Usulan Fitur:** Silakan sampaikan langsung melalui **[GitHub Issues Elyxora Tap](https://github.com/Rizkan25/Elyxora-Tap/issues)** atau melalui kolom **Dukungan (_Support_)** di halaman **[Chrome Web Store Elyxora Tap](https://chromewebstore.google.com/detail/kapgkenmloaeddlghjjgnapoegmhmkdf)**.
+- **Laporan Bug & Usulan Fitur:** Silakan sampaikan langsung melalui kolom **Dukungan (_Support_)** di halaman resmi **[Chrome Web Store Elyxora Tap](https://chromewebstore.google.com/detail/kapgkenmloaeddlghjjgnapoegmhmkdf)**.
 - **Informasi yang Disarankan Saat Melapor:**
   1. **Versi Ekstensi** _(tertera pada tab Pengaturan → **Backup & Data**)_ dan nama/versi peramban.
   2. **Deskripsi & Langkah Kejadian** _(apa yang diklik/diubah serta tampilan yang muncul)_.
