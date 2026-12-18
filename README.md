@@ -7,7 +7,7 @@
 ### Studio Tab Baru Bento Glass — Cepat, Tenang, dan Sepenuhnya Pribadi
 
 [![Pasang di Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-Pasang%20Ekstensi-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white)](https://chromewebstore.google.com/detail/kapgkenmloaeddlghjjgnapoegmhmkdf)
-[![Versi](https://img.shields.io/badge/Versi-2026.12.17.2-10B981?style=for-the-badge)](#spesifikasi--kompatibilitas)
+[![Versi](https://img.shields.io/badge/Versi-2026.12.18.1-10B981?style=for-the-badge)](#spesifikasi--kompatibilitas)
 [![Manifest V3](https://img.shields.io/badge/Manifest-V3-F59E0B?style=for-the-badge)](#arsitektur-privasi-local-first--transparansi-izin)
 [![Privasi](https://img.shields.io/badge/Privasi-100%25%20Lokal%20%7C%20Zero%20Tracking-06B6D4?style=for-the-badge)](#arsitektur-privasi-local-first--transparansi-izin)
 [![Bahasa](https://img.shields.io/badge/Bahasa-ID%20%26%20EN-6366F1?style=for-the-badge)](#10-pengalaman-dwibahasa-profil--tema-adaptif)
@@ -284,7 +284,7 @@ Tekan <kbd>S</kbd> atau klik ikon roda gigi untuk membuka panel **Pengaturan Ely
 | :------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Platform**         | Google Chrome & peramban berbasis Chromium (Edge, Brave, Opera, Vivaldi, Arc)                                                                          |
 | **Standar Ekstensi** | Manifest V3 (tanpa _remote code execution_)                                                                                                            |
-| **Versi Saat Ini**   | `2026.12.17.2` (CalVer)                                                                                                                                |
+| **Versi Saat Ini**   | `2026.12.18.1` (CalVer)                                                                                                                                |
 | **Pembaruan**        | Otomatis melalui Chrome Web Store & Service Worker MV3 cerdas (menunda restart jika pengguna sedang aktif mengetik, membuka modal, atau memutar musik) |
 | **Dukungan Bahasa**  | Bahasa Indonesia (`id`) & English (`en`)                                                                                                               |
 | **Siap Offline**     | Ya — UI inti, ikon Base64, catatan, wallpaper lokal `IndexedDB`, serta synthesizer musik ambient Web Audio tetap berfungsi saat offline                |
