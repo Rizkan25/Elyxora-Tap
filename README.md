@@ -7,7 +7,7 @@
 ### Studio Tab Baru Bento Glass — Cepat, Tenang, dan Sepenuhnya Pribadi
 
 [![Pasang di Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-Pasang%20Ekstensi-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white)](https://chromewebstore.google.com/detail/kapgkenmloaeddlghjjgnapoegmhmkdf)
-[![Versi](https://img.shields.io/badge/Versi-2026.12.21.2-10B981?style=for-the-badge)](#spesifikasi--kompatibilitas)
+[![Versi](https://img.shields.io/badge/Versi-2026.12.23.3-10B981?style=for-the-badge)](#spesifikasi--kompatibilitas)
 [![Manifest V3](https://img.shields.io/badge/Manifest-V3-F59E0B?style=for-the-badge)](#arsitektur-privasi-local-first--transparansi-izin)
 [![Privasi](https://img.shields.io/badge/Privasi-100%25%20Lokal%20%7C%20Zero%20Tracking-06B6D4?style=for-the-badge)](#arsitektur-privasi-local-first--transparansi-izin)
 [![Bahasa](https://img.shields.io/badge/Bahasa-ID%20%26%20EN-6366F1?style=for-the-badge)](#10-pengalaman-dwibahasa-profil--tema-adaptif)
@@ -209,8 +209,8 @@ Kapsul melayang elegan di bagian bawah layar untuk menemani aktivitas kerja:
 ### 8. Wallpaper Gambar, Live Video & 3D GPU Parallax
 
 - **Sumber Latar Beragam:** Gunakan wallpaper bawaan, tautan URL gambar, unggahan gambar lokal (`JPG`, `PNG`, `GIF`, `WebP`), **3 preset kanvas gradien** (_Obsidian Dark_, _Sunset Neon_, _Cyber Forest_), atau **Live Video Wallpaper** (`.mp4`, `.webm`).
-- **Penyimpanan `IndexedDB` Berkapasitas Tinggi:** Berkas gambar dan video lokal resolusi tinggi disimpan di `IndexedDB` peramban agar tidak membebani kuota sinkronisasi, disertai selector batas ukuran berkas (_Unlimited_, _50 MB_, _100 MB_, _200 MB_, _500 MB_).
-- **Ramah Baterai & CPU:** Pemutaran video latar dijeda otomatis seketika saat tab tidak aktif atau diminimalkan (`document.visibilityState`).
+- **Penyimpanan `IndexedDB` Berkapasitas Tinggi:** Berkas gambar dan video lokal resolusi tinggi disimpan di `IndexedDB` peramban agar tidak membebani kuota sinkronisasi, tanpa opsi pembatas ukuran berkas manual.
+- **Ramah Baterai & CPU:** Dilengkapi opsi **Jeda Otomatis Saat Tab Tidak Aktif** (aktif bawaan) yang menjeda pemutaran video latar saat tab tidak aktif atau diminimalkan, serta dapat diatur ke mode putar terus-menerus bila diinginkan.
 - **7 Tipe Framing Wallpaper & Filter Kontrol:** Pilih _No Image_, _Fill_, _Fit_, _Stretch_, _Tile_, _Center_, atau **Parallax (3D Mouse)** berbasis `requestAnimationFrame`, lengkap dengan pengatur tingkat blur (`0–30px`) dan overlay peredup (`0%–90%`) yang konsisten di Tema Terang maupun Gelap.
 
 ---
@@ -222,7 +222,7 @@ Tekan <kbd>S</kbd> atau klik ikon roda gigi untuk membuka panel **Pengaturan Ely
 | Tab                      | Pengaturan Utama di Dalamnya                                                                                                                                                                                                                                      |
 | :----------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **1. Tampilan & Gaya**   | Mode tema, 6 palet warna aksen + hex kustom, pemilih visual 10 gaya Top Bar, 7 gaya Search Bar (+ Custom Search), opasitas _backdrop_ latar belakang modal (untuk pratinjau live dasbor di belakang jendela solid), dan visibilitas watermark/logo _Elyxora Tap_. |
-| **2. Latar & Wallpaper** | Pemilih mode sumber wallpaper (default/URL/file/video), 3 preset kanvas gradien, 7 tipe framing wallpaper, slider blur & overlay gelap dengan live preview, serta batas ukuran file video.                                                                        |
+| **2. Latar & Wallpaper** | Pemilih mode sumber wallpaper (default/URL/file/video), 7 tipe framing wallpaper, kartu pratinjau tunggal yang menyatu dengan slider blur & overlay gelap, serta toggle jeda otomatis video saat tab tidak aktif.                                                 |
 | **3. Pintasan & Grid**   | Jumlah kolom grid (`3–6`), opasitas kartu, toggle Glass Blur, ukuran & radius ikon, toggle latar ikon/kartu + live preview, grup bawaan, 12 efek animasi transisi grup (+ None), visibilitas elemen grid, buka di tab baru, dan konfirmasi hapus.                 |
 | **4. Widget & Audio**    | Gaya jam & tanggal (11 opsi + Custom Clock), ukuran jam, format 12/24 jam, detik & tanggal; ukuran & transparansi widget cuaca, lokasi manual/otomatis, unit `°C`/`°F`, prakiraan 3 hari; serta konfigurasi lengkap Pemutar Lo-Fi CC0.                            |
 | **5. Profil & Umum**     | Nama sapaan pribadi, unggahan/URL foto & GIF profil lengkap dengan modal **Avatar Cropper (Geser, Zoom & Putar)**, tombol _Tes Tampilan Awal_, serta pemilihan bahasa (_Otomatis_, _Bahasa Indonesia_, _English_).                                                |
@@ -283,7 +283,7 @@ Tekan <kbd>S</kbd> atau klik ikon roda gigi untuk membuka panel **Pengaturan Ely
 | :------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Platform**         | Google Chrome & peramban berbasis Chromium (Edge, Brave, Opera, Vivaldi, Arc)                                                                          |
 | **Standar Ekstensi** | Manifest V3 (tanpa _remote code execution_)                                                                                                            |
-| **Versi Saat Ini**   | `2026.12.21.2` (CalVer)                                                                                                                                |
+| **Versi Saat Ini**   | `2026.12.23.3` (CalVer)                                                                                                                                |
 | **Pembaruan**        | Otomatis melalui Chrome Web Store & Service Worker MV3 cerdas (menunda restart jika pengguna sedang aktif mengetik, membuka modal, atau memutar musik) |
 | **Dukungan Bahasa**  | Bahasa Indonesia (`id`) & English (`en`)                                                                                                               |
 | **Siap Offline**     | Ya — UI inti, ikon Base64, catatan, wallpaper lokal `IndexedDB`, serta synthesizer musik ambient Web Audio tetap berfungsi saat offline                |
