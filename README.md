@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://i.ibb.co.com/vCZkds2n/Icon-Chrome-Web-Store.png" alt="Logo Elyxora Tap" width="92" />
+<img src="https://i.ibb.co/vxKqQ98L/Icon-Chrome-Web-Store.png" alt="Logo Elyxora Tap" width="92" />
 
 # Elyxora Tap
 
@@ -14,7 +14,7 @@
 
 <p>
   <a href="https://www.youtube.com/watch?v=K8CJ6LSZ_EE">
-    <img src="https://i.ibb.co.com/tw5nmqnL/promo-marquee-1400x560.png" alt="Pratinjau Utama Studio Tab Baru Elyxora Tap — Tonton Video Promo di YouTube" width="100%" />
+    <img src="https://i.ibb.co/Q3s2nPVf/promo-marquee-1400x560.png" alt="Pratinjau Utama Studio Tab Baru Elyxora Tap — Tonton Video Promo di YouTube" width="100%" />
   </a>
 </p>
 
@@ -24,7 +24,7 @@
 
 ---
 
-Setiap tab baru yang Anda buka menentukan fokus kerja Anda berikutnya. **Elyxora Tap** menggantikan halaman Tab Baru bawaan peramban yang datar menjadi sebuah **ruang kerja produktivitas Bento Glass** yang responsif, ringan, dan dirancang dengan akselerasi perangkat keras GPU—memadukan pintasan visual berkategori, bilah pencarian multi-mesin, jam telemetri digital, cuaca lokal senyap, catatan kilat, mode fokus Pomodoro, pemutar musik Lo-Fi bebas royalti, serta dukungan wallpaper video hingga 4K dalam satu layar yang rapi.
+Setiap tab baru yang Anda buka menentukan fokus kerja Anda berikutnya. **Elyxora Tap** menggantikan halaman Tab Baru bawaan peramban yang datar menjadi sebuah **ruang kerja produktivitas Bento Glass** yang responsif di **Desktop, Tablet/iPad, maupun Mobile**, ringan untuk perangkat berspesifikasi hemat, dan dirancang dengan akselerasi perangkat keras—memadukan pintasan visual berkategori, bilah pencarian multi-mesin, jam telemetri digital, cuaca ramah privasi, catatan kilat, mode fokus Pomodoro, pemutar musik Lo-Fi bebas royalti, serta dukungan wallpaper video hingga resolusi tinggi dalam satu layar yang rapi.
 
 > **Halaman Resmi Produk & Panduan Pengguna:** Halaman ini berfungsi sebagai etalase fitur, panduan penggunaan, serta pusat informasi pengguna. Ekstensi didistribusikan secara resmi dan terverifikasi melalui **Chrome Web Store**.
 
@@ -35,16 +35,17 @@ Setiap tab baru yang Anda buka menentukan fokus kerja Anda berikutnya. **Elyxora
 - [Mengapa Elyxora Tap?](#mengapa-elyxora-tap)
 - [Galeri Tampilan & Pratinjau Fitur](#galeri-tampilan--pratinjau-fitur)
 - [Panduan Fitur Lengkap](#panduan-fitur-lengkap)
-  - [1. Pintasan Visual Bento Grid & Manajemen Kategori](#1-pintasan-visual-bento-grid--manajemen-kategori)
-  - [2. 10 Gaya Top Bar & Pull-Tab yang Selaras](#2-10-gaya-top-bar--pull-tab-yang-selaras)
-  - [3. Bilah Pencarian Multi-Mesin & Voice Assistant](#3-bilah-pencarian-multi-mesin--voice-assistant)
-  - [4. Jam Telemetri Digital & Custom Clock Studio](#4-jam-telemetri-digital--custom-clock-studio)
-  - [5. Suite Produktivitas: Zen Mode, Focus Mode & Quick Notes](#5-suite-produktivitas-zen-mode-focus-mode--quick-notes)
-  - [6. Widget Cuaca Otomatis Senyap & Floating Popover](#6-widget-cuaca-otomatis-senyap--floating-popover)
-  - [7. Precision Bottom Dock & 18 Musik Lo-Fi CC0](#7-precision-bottom-dock--18-musik-lo-fi-cc0)
-  - [8. Wallpaper Gambar, Live Video & 3D GPU Parallax](#8-wallpaper-gambar-live-video--3d-gpu-parallax)
-  - [9. Bento Settings Studio (7 Tab Modular)](#9-bento-settings-studio-7-tab-modular)
+  - [1. Pengalaman 3 Perangkat & Mode Ringan Hemat Performa](#1-pengalaman-3-perangkat--mode-ringan-hemat-performa)
+  - [2. Pintasan Visual Bento Grid & Manajemen Kategori](#2-pintasan-visual-bento-grid--manajemen-kategori)
+  - [3. 10 Gaya Top Bar & Pull-Tab yang Selaras](#3-10-gaya-top-bar--pull-tab-yang-selaras)
+  - [4. Bilah Pencarian Multi-Mesin & Voice Assistant](#4-bilah-pencarian-multi-mesin--voice-assistant)
+  - [5. Jam Telemetri Digital & Custom Clock Studio](#5-jam-telemetri-digital--custom-clock-studio)
+  - [6. Suite Produktivitas: Zen Mode, Focus Mode & Quick Notes](#6-suite-produktivitas-zen-mode-focus-mode--quick-notes)
+  - [7. Widget Cuaca Ramah Privasi & Floating Popover](#7-widget-cuaca-ramah-privasi--floating-popover)
+  - [8. Precision Bottom Dock & 18 Musik Lo-Fi CC0](#8-precision-bottom-dock--18-musik-lo-fi-cc0)
+  - [9. Wallpaper Gambar, Live Video & 3D GPU Parallax](#9-wallpaper-gambar-live-video--3d-gpu-parallax)
   - [10. Pengalaman Dwibahasa, Profil & Tema Adaptif](#10-pengalaman-dwibahasa-profil--tema-adaptif)
+- [Bento Settings Studio (7 Tab Modular)](#bento-settings-studio-7-tab-modular)
 - [Pintasan Keyboard (Hotkey Cheatsheet)](#pintasan-keyboard-hotkey-cheatsheet)
 - [Arsitektur Privasi Local-First & Transparansi Izin](#arsitektur-privasi-local-first--transparansi-izin)
 - [Spesifikasi & Kompatibilitas](#spesifikasi--kompatibilitas)
@@ -56,36 +57,36 @@ Setiap tab baru yang Anda buka menentukan fokus kerja Anda berikutnya. **Elyxora
 
 ## Mengapa Elyxora Tap?
 
-| Keunggulan                                 | Pengalaman Nyata di Setiap Tab Baru                                                                                                                                                            |
-| :----------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Navigasi Kilat Berbasis Keyboard**       | Buka 8 situs teratas dengan menekan angka <kbd>1</kbd>–<kbd>8</kbd>, fokus ke kolom pencarian dengan <kbd>/</kbd> atau <kbd>Ctrl/Cmd + K</kbd>, dan rotasi mesin pencari lewat <kbd>Tab</kbd>. |
-| **Estetika Bento Glass yang Presisi**      | Tersedia **10 gaya Top Bar**, **11 gaya Jam & Tanggal**, **7 gaya Search Bar**, **12 animasi transisi kategori**, serta tema Terang, Gelap Obsidian, dan Otomatis Sesuai Sistem.               |
-| **Ekosistem Fokus Lengkap & Siap Offline** | Timer Pomodoro, Zen Mode, Quick Notes auto-save, 18 trek Lo-Fi CC0 1.0 + synthesizer ambient otomatis saat offline, serta caching ikon Base64 & video lokal di `IndexedDB`.                    |
-| **100% Local-First Tanpa Pelacakan**       | Tidak ada server pengembang, iklan, maupun pelacak analitik. Seluruh data tersimpan langsung di perangkat Anda dan dapat diekspor atau dipulihkan kapan saja dalam format `.json`.             |
+| Keunggulan                            | Pengalaman Nyata di Setiap Tab Baru                                                                                                                                                                                                                                  |
+| :------------------------------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Proporsional di 3 Jenis Perangkat** | Tata letak terpisah dan teroptimasi untuk **Desktop** (skala mengikuti resolusi monitor, tetap stabil saat jendela diperkecil), **Tablet/iPad** (potret & lanskap), serta **Mobile** (grid 2 kolom ramah jempol, _Bottom Drawer_, dan **Mode Ringan**).              |
+| **Navigasi Kilat & Dropdown Seragam** | Buka 8 situs teratas dengan angka <kbd>1</kbd>–<kbd>8</kbd>, fokus ke pencarian dengan <kbd>/</kbd> atau <kbd>Ctrl/Cmd + K</kbd>, rotasi mesin pencari lewat <kbd>Tab</kbd>, dan akses kategori tambahan lewat dropdown **Lainnya** yang seragam di semua perangkat. |
+| **Estetika Bento Glass & Aksen RGB**  | Tersedia **10 gaya Top Bar**, **11 gaya Jam & Tanggal**, **7 gaya Search Bar**, **12 animasi transisi kategori** (+ Tanpa Animasi), warna aksen instan dengan tombol spektrum **RGB**, serta tema Mode Siang, Gelap Obsidian, dan Otomatis.                          |
+| **Ekosistem Fokus & 100% Lokal**      | Timer Pomodoro bercincin cahaya utuh, Zen Mode, Catatan Cepat auto-save, 18 trek Lo-Fi CC0 1.0 + synthesizer ambient offline, wallpaper lokal `IndexedDB` tanpa batas ukuran manual, dan cadangan file lokal tanpa pelacakan.                                        |
 
 ---
 
 ## Galeri Tampilan & Pratinjau Fitur
 
-Berikut pratinjau antarmuka **Elyxora Tap** (`1280×800` px) yang memperlihatkan tata letak dasbor, gaya bilah navigasi, mode produktivitas, adaptasi tema, serta studio pengaturan lengkap:
+Berikut pratinjau antarmuka terbaru **Elyxora Tap** (`1280×800` px) yang memperlihatkan tata letak lintas perangkat, variasi bilah atas, suite produktivitas, adaptasi tema, serta studio pengaturan lengkap:
 
-|                                                           1. Dashboard Utama & Grid Pintasan Bento                                                           |                                                                2. 10 Gaya Top Bar & Pull-Tab Adaptif                                                                |
-| :----------------------------------------------------------------------------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------------------------------------------------------------------------------: |
-|                      <img src="https://i.ibb.co.com/xKC4dGvd/01-dashboard-utama.png" alt="Dashboard Utama Elyxora Tap" width="100%" />                       |                        <img src="https://i.ibb.co.com/9Hk8Vbvq/02-gaya-topbar.png" alt="Pilihan 10 Gaya Top Bar Elyxora Tap" width="100%" />                        |
-| _Tampilan utama berisi jam telemetri, kolom cari multi-mesin dengan ikon Google resmi, grid pintasan Bento 5 kolom bawaan, kapsul cuaca, dan pemutar Lo-Fi._ | _Koleksi gaya bilah navigasi (Border Tracer, Cyberpunk Neon, Floating Island, Neumorphism) lengkap dengan pull-tab terlipat, Zen Mode, dan dropdown overflow grup._ |
+|                                                          1. Dashboard Utama & Grid Pintasan Bento                                                           |                                                        2. 10 Gaya Top Bar & Dropdown Lainnya                                                        |
+| :---------------------------------------------------------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------------------------------------------------------------: |
+|             <img src="https://i.ibb.co/TVtCTrT/01-dashboard-utama.png" alt="Dashboard Utama Elyxora Tap di Desktop dan Mobile" width="100%" />              |         <img src="https://i.ibb.co/N6bpN7Yp/02-gaya-topbar.png" alt="Variasi Gaya Top Bar dan Dropdown Lainnya Elyxora Tap" width="100%" />         |
+| _Tampilan utama Desktop 5 kolom bawaan dan pratinjau Mobile 2 kolom lengkap dengan jam telemetri, cuaca Jakarta, pencarian multi-mesin, dan pemutar Lo-Fi._ | _Gaya bilah navigasi (Glassmorphism Mode Siang & Gelap Obsidian, Cyberpunk Neon, Neumorphism), Zen Mode minimalis, serta dropdown Lainnya terpadu._ |
 
-|                                                            3. Mode Fokus, Zen Mode & Quick Notes                                                             |                                                      4. Tema Terang, Tema Gelap & Cuaca Lokal                                                       |
-| :----------------------------------------------------------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------------------------------------------------------------: |
-|                      <img src="https://i.ibb.co.com/KZKYRFc/03-mode-fokus.png" alt="Suite Mode Fokus dan Catatan Kilat" width="100%" />                      |         <img src="https://i.ibb.co.com/ksMp0L78/04-tema-terang-gelap.png" alt="Tema Terang dan Gelap dengan Popover Cuaca" width="100%" />          |
-| _Sesi Fokus Pomodoro bercincin progres bercahaya penuh, target tugas, siklus kustom, kartu mini melayang, pemutar Lo-Fi CC0, serta catatan kilat auto-save._ | *Kontras adaptif di Mode Terang (*Light Glass*) maupun Mode Gelap (*Obsidian*), lengkap dengan kapsul cuaca dan floating popover prakiraan 3 hari.* |
+|                                                         3. Mode Fokus, Catatan & Audio Lo-Fi                                                         |                                                    4. Tema Terang, Gelap Obsidian & Cuaca                                                     |
+| :--------------------------------------------------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------------------------------------------------------: |
+|           <img src="https://i.ibb.co/JFHVJHX2/03-mode-fokus.png" alt="Mode Fokus Pomodoro, Catatan Cepat, dan Musik Lo-Fi" width="100%" />           |    <img src="https://i.ibb.co/Vk7scKs/04-tema-terang-gelap.png" alt="Tema Terang dan Gelap dengan Popover Prakiraan Cuaca" width="100%" />    |
+| _Cincin progres Pomodoro bercahaya penuh tanpa terpotong, target tugas, siklus kustom, kartu mini melayang, Catatan Cepat auto-save, dan Lo-Fi CC0._ | _Kontras tajam tanpa bayangan teks di Mode Siang maupun Gelap Obsidian, lengkap dengan popover Prakiraan Cuaca berikon pengaturan di header._ |
 
 <div align="center">
 
-#### 5. Studio Pengaturan 7 Tab & Privasi Lokal
+#### 5. Studio Pengaturan 7 Tab, Tablet & Mobile Berlabel Penuh
 
-<img src="https://i.ibb.co.com/3mYLBmGk/05-kustomisasi-penuh.png" alt="Studio Pengaturan Kustomisasi Penuh dan Privasi" width="84%" />
+<img src="https://i.ibb.co/Xx5jPxXH/05-kustomisasi-penuh.png" alt="Studio Pengaturan Desktop, Tablet Sidebar Lipat, dan Mobile Bar Lipat" width="84%" />
 
-_Panel Bento Settings 7 tab dengan kontrol opasitas latar belakang modal (pratinjau langsung di belakang dialog solid), menu klik kanan kontekstual, dan backup JSON lokal._
+_Panel Pengaturan dengan pemilih aksen warna spektrum RGB, sidebar lipat di Tablet, bar navigasi berlabel penuh di Mobile, Mode Ringan hemat daya, dan cadangan lokal._
 
 </div>
 
@@ -93,35 +94,45 @@ _Panel Bento Settings 7 tab dengan kontrol opasitas latar belakang modal (pratin
 
 ## Panduan Fitur Lengkap
 
-### 1. Pintasan Visual Bento Grid & Manajemen Kategori
+### 1. Pengalaman 3 Perangkat & Mode Ringan Hemat Performa
 
-Kelola seluruh situs favorit dan alur kerja harian dengan kartu bento yang adaptif terhadap lebar layar:
+**Elyxora Tap** mendeteksi ukuran layar, orientasi, serta jenis input (sentuh atau kursor presisi) sejak _frame_ pertama agar setiap perangkat tampil proporsional tanpa saling mengganggu:
 
-- **Tata Letak Bento Grid Proporsional:** Tampilkan pintasan dalam grid kartu modular berukuran presisi (`250 × 85 px`) dengan dukungan pilihan **3 hingga 6 kolom** yang otomatis menyesuaikan lebar layar.
-- **Drag & Drop Bebas:** Susun ulang posisi kartu pintasan secara langsung maupun pindahkan lintas kategori dengan menyeret kartu.
-- **Manajemen & Navigasi Kategori Rapi:** Buat, ubah nama, atur urutan, atau hapus grup kategori (dimulai dari grup _Default_). Mendukung badge penghitung jumlah item per tab, penentuan grup bawaan saat Tab Baru dibuka, serta bilah grup responsif berpola _overflow dropdown otomatis_ yang menyesuaikan jumlah tab di baris utama dan merangkum grup sisanya ke menu dropdown lengkap dengan jumlah pintasan serta indikator grup aktif.
-- **Ikon Asli Situs & Caching Offline:**
-  - Pengambilan favicon resmi multi-sumber otomatis yang di-cache menjadi **Base64** agar ikon tetap muncul saat peramban offline.
-  - Dukungan URL gambar kustom maupun unggahan file gambar lokal.
-- **12 Animasi Transisi Kategori (+ Opsi Tanpa Animasi):** Efek perpindahan antar grup mulai dari _Fade Up_, _Cascade Fade In_, _Coming from Left_, _Zoom In_, _Rotate_, _3D Flip_, hingga animasi ikon dinamis.
-- **Bento Glass Multi-Zone Context Menu:** Klik kanan di **berbagai zona utama antarmuka** menghadirkan aksi cepat yang relevan dengan area yang diklik—berbeda untuk kartu pintasan, tab kategori, area kosong grup pintasan, bilah navigasi, widget cuaca, jam & sapaan, bilah pencarian, pemutar audio Lo-Fi, catatan cepat, sesi fokus, hingga area wallpaper kosong—terintegrasi penuh dengan tema Terang/Gelap, dwibahasa ID/EN, penyesuaian otomatis agar tidak terpotong batas layar (_viewport_), serta tetap menjaga menu klik kanan bawaan browser di dalam kolom teks yang sedang diketik.
-- **Kustomisasi Tampilan Kartu Penuh:** Kendalikan transparansi kartu (`0%–100%`), efek _Glass Blur_, ukuran ikon (`60%–150%`), kelengkungan sudut ikon (`0–30px`), serta latar ikon/kartu dengan satu pratinjau kartu terpadu. Anda juga dapat menyembunyikan grid, tombol `+ Tambah Pintasan`, atau bar grup sesuai kebutuhan.
+- **Desktop:** Skala mengikuti resolusi monitor secara proporsional dari layar laptop hingga monitor layar lebar maupun resolusi ultra tinggi. Saat jendela browser diperkecil (_Restore Down_), ukuran kartu pintasan, ikon, dan teks tetap terkunci stabil—hanya jumlah kolom dan area gulir yang menyesuaikan.
+- **Tablet & iPad:** Proporsional pada mode potret maupun lanskap dengan lebar elemen seimbang di tengah layar, bebas sisa petunjuk tombol keyboard khusus desktop, serta navigasi Pengaturan berupa **sidebar berlabel penuh yang dapat dilipat**.
+- **Mobile:** Grid **2 kolom penuh** yang ramah jangkauan jempol, **Bottom Drawer** untuk navigasi utama dan ringkasan cuaca, placeholder pencarian ringkas, navigasi Pengaturan berupa **bar lipat berlabel penuh** tanpa teks terpotong, serta **Mode Ringan / Hemat Performa** (_Otomatis_, _Aktif_, atau _Nonaktif_) untuk menjaga penggunaan RAM, CPU, dan baterai tetap minimal di perangkat berspesifikasi ringan.
 
 ---
 
-### 2. 10 Gaya Top Bar & Pull-Tab yang Selaras
+### 2. Pintasan Visual Bento Grid & Manajemen Kategori
 
-Bilah navigasi atas **Elyxora Tap** menampung kapsul mode kerja (_Pintasan_, _Zen Mode_, _Focus Mode_, _Notes_), kapsul cuaca, serta akses cepat Pengaturan. Bilah dapat dilipat ke atas kapan saja menggunakan **pull-tab** di sudut kanan bawah header yang ikut beradaptasi dengan tema aktif.
+Kelola seluruh situs favorit dan alur kerja harian dengan kartu bento yang adaptif terhadap lebar layar:
+
+- **Tata Letak Bento Grid Proporsional:** Tampilkan pintasan dalam grid kartu modular rapi dengan pilihan **3 hingga 6 kolom** (**5 kolom** sebagai bawaan) yang otomatis menyesuaikan lebar ruang layar tanpa overflow horizontal.
+- **Drag & Drop Bebas:** Susun ulang posisi kartu pintasan secara langsung maupun pindahkan lintas kategori dengan menyeret kartu.
+- **Manajemen & Dropdown `Lainnya` Seragam:** Buat, ubah nama, atur urutan, atau hapus grup kategori (mulai dari grup _Default_). Bilah tab grup menggunakan dropdown **`Lainnya` / `More`** secara seragam di Desktop, Tablet, maupun Mobile—tombol hanya muncul ketika grup benar-benar melebihi lebar satu baris, lengkap dengan hitungan akurat dan indikator grup aktif tanpa chip terpotong.
+- **Ikon Asli Situs & Penyimpanan Offline:**
+  - Pengambilan favicon resmi multi-sumber otomatis yang disimpan lokal agar tetap tampil saat peramban offline.
+  - Dukungan tautan gambar kustom maupun unggahan file gambar dari perangkat Anda.
+- **12 Animasi Transisi Kategori (+ Tanpa Animasi):** Efek perpindahan antar grup mulai dari _Fade Up_, _Cascade Fade In_, _Coming from Left_, _Zoom In_, _Rotate_, _3D Flip_, hingga animasi ikon dinamis.
+- **Bento Glass Multi-Zone Context Menu:** Klik kanan di berbagai zona antarmuka menghadirkan aksi cepat sesuai area—kartu pintasan, tab kategori, area kosong grup, bilah navigasi, widget cuaca, jam & sapaan, bilah pencarian, pemutar audio Lo-Fi, catatan cepat, sesi fokus, hingga area wallpaper kosong—selaras dengan tema aktif dan tetap menjaga menu bawaan browser di dalam kolom ketik.
+- **Kontrol Tampilan Kartu Presisi:** Atur **Tingkat Blur Kartu** (`0–40px`, bawaan **8px**) bersama efek _Glass Blur_, **Ukuran Ikon** (`60%–150%`, bawaan **120%**), **Radius Ikon** (`0–50px`, bawaan **20px**), serta mode latar ikon atau kartu yang tersinkron langsung dengan pratinjau kartu dan dasbor sejak _frame_ pertama.
+
+---
+
+### 3. 10 Gaya Top Bar & Pull-Tab yang Selaras
+
+Bilah navigasi atas **Elyxora Tap** menampung kapsul mode kerja (_Pintasan_, _Zen Mode_, _Mode Fokus_, _Notes_), kapsul cuaca, serta akses cepat Pengaturan. Bilah dapat dilipat ke atas kapan saja menggunakan **pull-tab** yang ikut beradaptasi dengan tema aktif.
 
 <details>
 <summary><strong>Lihat Daftar 10 Gaya Top Bar Tersedia</strong></summary>
 
-1. **Glassmorphism Digital** _(Bawaan)_ — Kaca buram transparan dengan `backdrop-blur` dan tepi halus.
+1. **Glassmorphism Digital** _(Bawaan)_ — Kaca buram transparan dengan tepi halus.
 2. **Dark Mode Sleek (OLED)** — Latar pekat yang bersih, modern, dan kontras tinggi.
 3. **Minimal** — Tampilan ultra-ringan tanpa batas mencolok.
 4. **Swiss Minimalist & Bold** — Garis pemisah geometris tegas berkarakter editorial.
 5. **Border Tracer** — Animasi berkas cahaya berputar menyusuri tepi kapsul navigasi.
-6. **Cyberpunk Neon** — Garis neon menyala dengan efek pendaran (_glow_) futuristik.
+6. **Cyberpunk Neon** — Garis neon menyala dengan efek pendaran futuristik.
 7. **Segmented Control** — Kapsul interaktif dengan indikator pilihan yang bergeser mulus.
 8. **Floating Island** — Bilah kapsul melayang berjarak dari tepi atas layar.
 9. **Neumorphism** — Permukaan _tactile_ lembut dengan bayangan timbul dan tenggelam.
@@ -131,54 +142,53 @@ Bilah navigasi atas **Elyxora Tap** menampung kapsul mode kerja (_Pintasan_, _Ze
 
 ---
 
-### 3. Bilah Pencarian Multi-Mesin & Voice Assistant
+### 4. Bilah Pencarian Multi-Mesin & Voice Assistant
 
-- **4 Mesin Pencari Utama:** Berpindah instan antara **Google**, **Brave Search**, **Microsoft Bing**, dan **DuckDuckGo** lewat menu dropdown atau menekan tombol <kbd>Tab</kbd> saat kursor berada di kolom pencarian.
-- **Saran Pencarian Real-Time:** Saran kata kunci otomatis (_autocomplete_) dengan _debounce_ cerdas yang hemat kuota dan otomatis dibatalkan jika Anda mengetik kata baru.
+- **4 Mesin Pencari Utama:** Berpindah instan antara **Google**, **Brave Search**, **Microsoft Bing**, dan **DuckDuckGo** lewat menu dropdown yang selaras tema aktif atau menekan tombol <kbd>Tab</kbd> saat di desktop.
+- **Saran Pencarian Real-Time:** Saran kata kunci otomatis dengan _debounce_ cerdas yang hemat kuota dan otomatis dibatalkan jika Anda mengetik kata baru.
 - **Pencarian Suara (_Voice Search_):** Tekan ikon mikrofon untuk melakukan pencarian lewat dikte suara berbasis _Web Speech API_ mengikuti bahasa aktif.
-- **7 Gaya Search Bar (Termasuk Editor Custom):** Pilih _Default_, _Minimal_, _Glassmorphism_, _Neumorphism_, _Cyberpunk Neon_, _Dark Mode Sleek_, atau aktifkan **Custom** untuk mengatur sendiri warna teks, latar transparan, opasitas (`0%–100%`), blur (`0–40px`), radius (`0–40px`), padding, border, bayangan (_box-shadow_), serta warna ikon.
+- **7 Gaya Search Bar (Termasuk Editor Custom):** Pilih _Default_, _Minimal_, _Glassmorphism_, _Neumorphism_, _Cyberpunk Neon_, _Dark Mode Sleek_, atau aktifkan **Custom** untuk mengatur sendiri warna teks, latar transparan, opasitas, blur, radius, padding, border, bayangan, serta warna ikon.
 
 ---
 
-### 4. Jam Telemetri Digital & Custom Clock Studio
+### 5. Jam Telemetri Digital & Custom Clock Studio
 
-- **Presisi Tabular & Context Ribbon:** Menampilkan jam digital berbasis _Space Grotesk_ beserta kapsul konteks tunggal yang menyatukan penanggalan lokal lengkap dan nama kota aktif pengguna, diikuti sapaan personal yang berubah otomatis sesuai waktu hari.
-- **Format Fleksibel:** Dukung format **24 Jam** maupun **12 Jam (AM/PM)**, opsi tampil/sembunyi detik (aktif bawaan), dan opsi visibilitas tanggal.
+- **Presisi Tabular & Context Ribbon:** Menampilkan jam digital berbasis _Space Grotesk_ tanpa kotak pembatas di belakang angka (termasuk saat Mode Ringan aktif), disertai kapsul konteks penanggalan lokal dan nama kota aktif, serta sapaan personal otomatis sesuai waktu hari.
+- **Format Fleksibel:** Dukung format **24 Jam** maupun **12 Jam (AM/PM)**, opsi tampil/sembunyi detik (aktif bawaan di mode penuh), dan opsi visibilitas tanggal.
 - **10 Preset Jam + Custom Clock Studio:**
   - _Swiss Minimalist & Bold_ _(Bawaan)_, _Glassmorphism Digital_, _Cyberpunk Neon_, _Minimal_, _Amber Telemetry_, _Retro 7-Segment CRT_, _Gradient Rainbow_, _Mechanical Flip Clock_, _Border Tracer_, dan _OLED Dark Mode_.
-  - **Custom Clock Studio** memberi kebebasan penuh atas warna teks, latar solid/transparan, **8 jenis font**, ketebalan font (`100–900`), _letter-spacing_, opasitas, padding, kelengkungan sudut, border, bayangan, serta **8 animasi CSS** (_Tidak Ada_, _Neon Pulse_, _Rainbow Scroll_, _Border Tracer_, _Glass Shimmer_, _CRT Flicker_, _OLED Flicker_, _Shadow Pulse_).
+  - **Custom Clock Studio** memberi kebebasan penuh atas warna teks, latar solid atau transparan, **8 jenis font**, ketebalan font (`100–900`), _letter-spacing_, opasitas, padding, kelengkungan sudut, border, bayangan, serta **8 animasi visual**.
 
 ---
 
-### 5. Suite Produktivitas: Zen Mode, Focus Mode & Quick Notes
+### 6. Suite Produktivitas: Zen Mode, Focus Mode & Quick Notes
 
 - **Minimal Zen Mode:** Menyembunyikan grid pintasan, tab grup, dan widget sekunder untuk memberi ruang bernapas di atas wallpaper pilihan, sementara jam digital dan bilah pencarian tetap tersedia untuk akses cepat.
 - **Bento Glass Focus Studio (Pomodoro):**
   - Alur fase berurutan sesuai metode Pomodoro standar: selalu mulai dari **Fokus**, membuka **Istirahat Pendek** setelah fokus tuntas penuh, serta membuka **Istirahat Panjang** saat seluruh putaran siklus terpenuhi lengkap dengan perkiraan waktu selesai siklus.
-  - Cincin progres melingkar dengan nuansa warna berbeda per fase, target putaran kustom (`1–10` putaran, bawaan `4`), statistik sesi selesai hari ini, serta kolom **target tugas aktif** (kutipan motivasi tampil otomatis saat target kosong).
-  - Pengaturan durasi **Fokus** dan **Istirahat Pendek/Panjang** terpisah, pengisian menit kustom dengan mengklik langsung angka hitung mundur, serta popover opsi ringkas untuk target putaran, **Lanjut Otomatis**, alarm lembut, **Sinkron Lo-Fi**, sisa waktu pada judul tab browser, dan **mode kartu mini melayang** di sudut layar.
-- **Quick Notes Scratchpad (Floating Popover):**
-  - Muncul ringkas tepat di bawah tombol **Notes** tanpa menggelapkan layar, sehingga dasbor tetap dapat dilihat dan diakses.
-  - Dilengkapi **auto-save instan**, penghitung **karakter dan kata**, tombol **Salin** satu klik ke clipboard, serta tombol **Bersihkan** dengan konfirmasi.
+  - Cincin progres melingkar bercahaya penuh tanpa tepi terpotong di Mode Siang maupun Gelap Obsidian, target putaran kustom (`1–10` putaran, bawaan `4`), statistik sesi selesai hari ini, serta kolom **target tugas aktif**.
+  - Pengaturan durasi **Fokus** dan **Istirahat Pendek/Panjang** terpisah, pengisian menit kustom langsung dari angka hitung mundur, popover opsi ringkas untuk **Lanjut Otomatis**, alarm lembut, **Sinkron Lo-Fi**, sisa waktu pada judul tab browser, dan **mode kartu mini melayang**.
+- **Catatan Cepat (Floating Popover):**
+  - Muncul ringkas tepat di bawah tombol **Notes** tanpa menggelapkan layar, dilengkapi **auto-save instan**, penghitung **karakter dan kata**, tombol **Salin** satu klik, serta tombol **Bersihkan** dengan konfirmasi.
 
 ---
 
-### 6. Widget Cuaca Otomatis Senyap & Floating Popover
+### 7. Widget Cuaca Ramah Privasi & Floating Popover
 
-- **Ringkas di Header, Lengkap di Popover:** Bilah atas menampilkan ringkasan lokasi dan suhu (`°C` atau `°F`). Saat diklik, terbuka **Floating Dropdown Popover** tepat di bawahnya (tanpa menutup layar) berisi kondisi langit, kelembaban, kecepatan angin, indeks UV, dan **prakiraan 3 hari ke depan** (dapat diaktifkan/sembunyikan).
-- **Deteksi Lokasi Otomatis Tanpa Pop-Up:** Saat lokasi manual dikosongkan, sistem membaca koordinat perangkat secara senyap **hanya jika izin geolokasi browser sudah berstatus aktif (`granted`)**, sehingga tidak pernah memunculkan pop-up izin lokasi yang mengganggu ketika Anda membuka tab baru.
-- **Cadangan Terkendali & Pencarian Kota Cepat:** Jika geolokasi browser belum aktif atau ditolak, widget tidak diam-diam menampilkan kota yang meleset—pengguna dapat mengizinkan deteksi langsung, mengetik kota manual lewat _autocomplete_ langsung di dalam popover maupun Pengaturan, atau secara eksplisit memilih **Wilayah Otomatis** konsensus 4 sumber yang diberi penanda transparan.
+- **Ringkas di Header, Lengkap di Popover:** Bilah atas menampilkan ringkasan lokasi dan suhu (`°C` atau `°F`). Saat diklik, terbuka panel **Prakiraan Cuaca** tepat di bawahnya berisi kondisi langit, kelembaban, kecepatan angin, indeks UV, **prakiraan 3 hari ke depan**, serta tombol ikon roda gigi di header untuk membuka Pengaturan secara cepat tanpa duplikasi tombol di baris bawah.
+- **Deteksi Otomatis Senyap & Teks Ramah Privasi:** Saat kota manual belum dipilih, sistem menampilkan ajakan netral (**Pilih Kota untuk Cuaca** / **Gunakan Wilayah Otomatis**). Pembacaan koordinat perangkat dilakukan secara senyap **hanya ketika izin geolokasi browser sudah berstatus aktif**, sehingga tidak pernah memunculkan pop-up izin yang mengganggu setiap kali Anda membuka tab baru.
+- **Tersinkron Satu Sumber:** Label kota di bawah jam dan jendela cuaca selalu bersumber dari satu state lokasi yang sama, lengkap dengan pencarian kota manual cepat langsung dari popover maupun Pengaturan.
 
 ---
 
-### 7. Precision Bottom Dock & 18 Musik Lo-Fi CC0
+### 8. Precision Bottom Dock & 18 Musik Lo-Fi CC0
 
-Kapsul melayang elegan di bagian bawah layar untuk menemani aktivitas kerja:
+Kapsul pemutar musik yang lebar dan posisinya menyatu proporsional dengan alur konten di Desktop, Tablet, maupun Mobile:
 
-- **18 Koleksi Musik Public Domain (CC0 1.0):** Seluruh trek bawaan berasal dari koleksi musik bebas hak cipta **CC0 1.0** dengan pemutaran berlanjut otomatis antar trek dan equalizer spektrum 4-bar yang bergerak dinamis.
-- **Saluran Kustom (_Custom Stream URL_):** Pasang tautan audio stream daring milik Anda sendiri lengkap dengan judul trek dan nama artis kustom.
-- **Synthesizer Ambient Offline Otomatis:** Saat perangkat kehilangan koneksi internet, mesin _Web Audio API Oscillator_ otomatis menghasilkan alunan akord ambient hangat (_A minor 9 warm pad_) secara lokal di memori peramban tanpa error jaringan.
-- **Kontrol Instan:** Putar/jeda (<kbd>P</kbd>), bisukan (<kbd>M</kbd>), ganti trek (<kbd>]</kbd>), atur volume awal (`0%–100%`), aktifkan _Auto-Play_, atau klik kanan langsung pada pemutar musik untuk membuka bagian konfigurasi Lo-Fi di Pengaturan.
+- **18 Koleksi Musik Public Domain (CC0 1.0):** Seluruh trek bawaan bebas hak cipta dengan pemutaran berlanjut otomatis antar trek dan indikator equalizer 4-bar yang dinamis.
+- **Saluran Kustom:** Pasang tautan siaran audio pilihan Anda sendiri lengkap dengan judul trek dan nama artis kustom.
+- **Synthesizer Ambient Offline Otomatis:** Saat perangkat kehilangan koneksi internet, mesin _Web Audio API Oscillator_ otomatis menghasilkan alunan akord ambient hangat secara lokal tanpa error jaringan.
+- **Kontrol Instan:** Putar/jeda (<kbd>P</kbd>), bisukan (<kbd>M</kbd>), ganti trek (<kbd>]</kbd>), atur volume awal (`0%–100%`), aktifkan _Auto-Play_, atau klik kanan langsung pada pemutar musik untuk membuka konfigurasi Lo-Fi di Pengaturan.
 
 <details>
 <summary><strong>Lihat Daftar 18 Trek Musik Lo-Fi CC0 1.0 Bawaan</strong></summary>
@@ -206,38 +216,39 @@ Kapsul melayang elegan di bagian bawah layar untuk menemani aktivitas kerja:
 
 ---
 
-### 8. Wallpaper Gambar, Live Video & 3D GPU Parallax
+### 9. Wallpaper Gambar, Live Video & 3D GPU Parallax
 
-- **Sumber Latar Beragam:** Gunakan wallpaper bawaan, tautan URL gambar, unggahan gambar lokal (`JPG`, `PNG`, `GIF`, `WebP`), **3 preset kanvas gradien** (_Obsidian Dark_, _Sunset Neon_, _Cyber Forest_), atau **Live Video Wallpaper** (`.mp4`, `.webm`).
-- **Penyimpanan `IndexedDB` Berkapasitas Tinggi:** Berkas gambar dan video lokal resolusi tinggi disimpan di `IndexedDB` peramban agar tidak membebani kuota sinkronisasi, tanpa opsi pembatas ukuran berkas manual.
-- **Ramah Baterai & CPU:** Dilengkapi opsi **Jeda Otomatis Saat Tab Tidak Aktif** (aktif bawaan) yang menjeda pemutaran video latar saat tab tidak aktif atau diminimalkan, serta dapat diatur ke mode putar terus-menerus bila diinginkan.
-- **7 Tipe Framing Wallpaper & Filter Kontrol:** Pilih _No Image_, _Fill_, _Fit_, _Stretch_, _Tile_, _Center_, atau **Parallax (3D Mouse)** berbasis `requestAnimationFrame`, lengkap dengan pengatur tingkat blur (`0–30px`) dan overlay peredup (`0%–90%`) yang konsisten di Tema Terang maupun Gelap.
-
----
-
-### 9. Bento Settings Studio (7 Tab Modular)
-
-Tekan <kbd>S</kbd> atau klik ikon roda gigi untuk membuka panel **Pengaturan Elyxora Tap** yang responsif di berbagai ukuran layar dan **dapat digeser (_draggable_)** dengan pembatasan area viewport otomatis:
-
-| Tab                      | Pengaturan Utama di Dalamnya                                                                                                                                                                                                                                      |
-| :----------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **1. Tampilan & Gaya**   | Mode tema, 6 palet warna aksen + hex kustom, pemilih visual 10 gaya Top Bar, 7 gaya Search Bar (+ Custom Search), opasitas _backdrop_ latar belakang modal (untuk pratinjau live dasbor di belakang jendela solid), dan visibilitas watermark/logo _Elyxora Tap_. |
-| **2. Latar & Wallpaper** | Pemilih mode sumber wallpaper (default/URL/file/video), 7 tipe framing wallpaper, kartu pratinjau tunggal yang menyatu dengan slider blur & overlay gelap, serta toggle jeda otomatis video saat tab tidak aktif.                                                 |
-| **3. Pintasan & Grid**   | Jumlah kolom grid (`3–6`), opasitas kartu, toggle Glass Blur, ukuran & radius ikon, toggle latar ikon/kartu + live preview, grup bawaan, 12 efek animasi transisi grup (+ None), visibilitas elemen grid, buka di tab baru, dan konfirmasi hapus.                 |
-| **4. Widget & Audio**    | Gaya jam & tanggal (11 opsi + Custom Clock), ukuran jam, format 12/24 jam, detik & tanggal; ukuran & transparansi widget cuaca, lokasi manual/otomatis, unit `°C`/`°F`, prakiraan 3 hari; serta konfigurasi lengkap Pemutar Lo-Fi CC0.                            |
-| **5. Profil & Umum**     | Nama sapaan pribadi, unggahan/URL foto & GIF profil lengkap dengan modal **Avatar Cropper (Geser, Zoom & Putar)**, tombol _Tes Tampilan Awal_, serta pemilihan bahasa (_Otomatis_, _Bahasa Indonesia_, _English_).                                                |
-| **6. Pintasan Keyboard** | Daftar lengkap cheatsheet hotkey navigasi cepat Elyxora Tap.                                                                                                                                                                                                      |
-| **7. Backup & Data**     | Indikator status penyimpanan lokal, **Export JSON**, **Import JSON** tervalidasi, **Reset Data** ke setelan pabrik, serta info versi & performa ekstensi.                                                                                                         |
-
-> Setiap tab konfigurasi dilengkapi tombol **Reset Tab Ini**, **Batal**, dan **Simpan Pengaturan**; sedangkan perubahan yang belum disimpan akan dikembalikan dengan rapi saat modal ditutup. Antarmuka dasbor juga dilindungi dari seleksi teks acak saat klik/seret maupun menekan <kbd>Ctrl+A</kbd> (kecuali di kolom input dan catatan).
+- **Sumber Latar Beragam:** Gunakan wallpaper bawaan, tautan gambar web, unggahan gambar lokal (termasuk gambar bergerak), **3 preset kanvas gradien** (_Obsidian Dark_, _Sunset Neon_, _Cyber Forest_), atau wallpaper video lokal beresolusi tinggi.
+- **Kartu Pratinjau Terpadu Tanpa Duplikasi:** Saat media kosong, hanya area unggah yang tampil; begitu gambar atau video dipilih, area tersebut langsung berubah menjadi **satu kartu pratinjau terpadu** bersama nama berkas, indikator status, slider **Efek Blur** (`0–30px`) dan **Overlay Gelap** (`0%–90%`), serta tombol **Ganti** dan **Hapus**.
+- **Penyimpanan `IndexedDB` Tanpa Batas Ukuran Manual:** Berkas media lokal berukuran besar disimpan langsung di `IndexedDB` peramban tanpa pembatas ukuran berkas dari menu pengaturan agar kuota sinkronisasi tetap ringan.
+- **Jeda Otomatis & Parallax Video:** Dilengkapi opsi **Jeda Otomatis Saat Tab Tidak Aktif** (aktif bawaan) yang menghentikan render video saat tab atau jendela tidak aktif, serta **7 mode penataan layar** termasuk **Parallax 3D** yang responsif pada wallpaper gambar maupun video (dan otomatis dimatikan di Mode Ringan/perangkat sentuh agar hemat daya).
 
 ---
 
 ### 10. Pengalaman Dwibahasa, Profil & Tema Adaptif
 
-- **Onboarding Pertama Kali:** Saat pertama kali dipasang, pengguna disambut layar onboarding untuk menentukan nama sapaan serta visibilitas watermark _Elyxora Tap_—cukup sekali isi atau lewati.
-- **Dwibahasa Penuh (Indonesia & English):** Otomatis mengikuti bahasa sistem peramban (`id`/`in` → Bahasa Indonesia, lainnya → Bahasa Inggris) dan dapat diganti seketika di tab _Profil & Umum_ tanpa memuat ulang halaman (**468 kunci terjemahan** tersinkron penuh).
-- **Tema Terang, Gelap Obsidian & Sistem:** Dirancang dengan kontras terjaga di Mode Siang (_Terang_) maupun Mode Malam (_Gelap Obsidian_), plus sinkronisasi otomatis mengikuti preferensi sistem operasi.
+- **Onboarding Pertama Kali:** Sambutan awal ringkas untuk menentukan nama sapaan serta visibilitas watermark _Elyxora Tap_—cukup sekali isi atau lewati.
+- **Editor Foto Profil Auto-Zoom:** Modal **Sesuaikan Foto Profil** yang menyatu dengan gaya Elyxora Tap—menawarkan pemusatan dan perbesaran otomatis pada area lingkaran pilihan, geser langsung, putar 90°, serta dukungan gambar statis maupun animasi agar tetap bergerak.
+- **Dwibahasa Penuh (Indonesia & English):** Otomatis mengikuti bahasa peramban dan dapat diubah instan tanpa memuat ulang halaman (**618 kunci terjemahan** tersinkron penuh di seluruh antarmuka sejak _frame_ pertama).
+- **Tema Adaptif & Aksen Warna RGB:** Beralih mulus antara **Mode Siang** (bebas bayangan teks gelap pada chip & badge), **Gelap Obsidian**, dan **Otomatis**, lengkap dengan 6 preset aksen warna dan tombol tambah spektrum **RGB** yang langsung aktif seketika.
+
+---
+
+## Bento Settings Studio (7 Tab Modular)
+
+Tekan <kbd>S</kbd> atau klik ikon roda gigi untuk membuka panel **Pengaturan Elyxora Tap**—menggunakan tab vertikal penuh di Desktop, **sidebar lipat berlabel penuh** di Tablet, dan **bar lipat berlabel penuh** di Mobile:
+
+| Tab                      | Pengaturan Utama di Dalamnya                                                                                                                                                                                                                                                                                                                                |
+| :----------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **1. Tampilan & Gaya**   | Mode tema, 6 palet warna aksen + pemilih spektrum **RGB** instan, pemilih visual 10 gaya Top Bar, 7 gaya Search Bar (+ Custom Search), opasitas _backdrop_ latar belakang modal, **Mode Ringan / Hemat Performa** (di perangkat sentuh/mobile), dan visibilitas logo _Elyxora Tap_.                                                                         |
+| **2. Latar & Wallpaper** | Mode sumber wallpaper (bawaan/tautan/galeri/video), 7 tipe penataan layar termasuk Parallax video, **kartu pratinjau terpadu** bersama slider blur & overlay gelap, serta toggle jeda otomatis video saat tab tidak aktif.                                                                                                                                  |
+| **3. Pintasan & Grid**   | Kolom grid (`3–6`, bawaan **5**), **Tingkat Blur Kartu** (`0–40px`, bawaan **8px**), toggle Glass Blur, ukuran ikon (bawaan **120%**) & radius ikon (`0–50px`, bawaan **20px**), mode latar ikon/kartu + pratinjau langsung, grup bawaan, 12 efek animasi transisi grup (+ Tanpa Animasi), visibilitas elemen grid, buka di tab baru, dan konfirmasi hapus. |
+| **4. Widget & Audio**    | Gaya jam & tanggal (11 opsi + Custom Clock), ukuran jam, format 12/24 jam, detik & tanggal; ukuran & transparansi widget cuaca, pencarian kota manual/otomatis, unit `°C`/`°F`, prakiraan 3 hari; serta konfigurasi lengkap Pemutar Lo-Fi CC0.                                                                                                              |
+| **5. Profil & Umum**     | Nama sapaan pribadi, unggahan/tautan foto profil dengan editor **Sesuaikan Foto Profil** _auto-zoom_ (gambar statis & animasi), tombol _Tes Tampilan Awal_, serta pemilihan bahasa (_Otomatis_, _Bahasa Indonesia_, _English_).                                                                                                                             |
+| **6. Pintasan Keyboard** | Daftar lengkap panduan tombol pintas cepat khusus navigasi Desktop.                                                                                                                                                                                                                                                                                         |
+| **7. Backup & Data**     | Indikator status penyimpanan lokal, ekspor & impor cadangan lokal tervalidasi, **Reset Data** ke setelan pabrik, serta info versi & performa ekstensi.                                                                                                                                                                                                      |
+
+> Setiap tab konfigurasi dilengkapi tombol **Reset Tab Ini**, **Batal**, dan **Simpan Pengaturan**; perubahan yang belum disimpan otomatis dikembalikan rapi saat modal ditutup.
 
 ---
 
@@ -264,29 +275,29 @@ Tekan <kbd>S</kbd> atau klik ikon roda gigi untuk membuka panel **Pengaturan Ely
 
 - **Tanpa Server Pengembang & Tanpa Pelacakan:** Tidak ada server analitik, tidak ada telemetri penggunaan, tidak ada iklan, dan tidak ada pengumpulan identitas ataupun riwayat penjelajahan.
 - **Penyimpanan Sepenuhnya di Perangkat:**
-  - Preferensi, grup, pintasan, catatan, dan status pembaruan tersimpan lokal di `chrome.storage.local` (dengan cache sinkronisasi cepat di `localStorage`) serta otomatis tersinkron antar tab yang terbuka.
-  - Wallpaper gambar/video berukuran besar disimpan terpisah di `IndexedDB` lokal.
-- **Cadangan JSON yang Aman:** Fitur **Export JSON** menggunakan dialog penyimpanan file native peramban, sementara **Import JSON** menyaring tipe data, memvalidasi skema, dan menolak _prototype pollution_.
+  - Preferensi, grup, pintasan, catatan, dan status pembaruan tersimpan lokal di penyimpanan peramban (dengan cache sinkronisasi cepat agar tampilan stabil sejak _frame_ pertama) serta otomatis tersinkron antar tab yang terbuka.
+  - Wallpaper gambar maupun video lokal berukuran besar disimpan terpisah di `IndexedDB` lokal.
+- **Cadangan Lokal yang Aman:** Fitur ekspor cadangan menggunakan dialog simpan native peramban, sementara fitur impor memvalidasi struktur dan tipe data secara ketat sebelum diterapkan.
 - **Transparansi Izin `manifest.json`:**
 
-| Izin / Akses                              | Tujuan Fungsional & Batasan                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| :---------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `storage`                                 | Menyimpan pengaturan, daftar pintasan, grup kategori, catatan, dan metadata pembaruan ekstensi secara lokal di perangkat Anda.                                                                                                                                                                                                                                                                                                                                                                                               |
-| `geolocation`                             | Opsional & senyap (_tidak memunculkan pop-up paksa_). Hanya membaca koordinat kasar saat izin perangkat sudah aktif dan mode lokasi otomatis dipilih untuk menampilkan cuaca lokal.                                                                                                                                                                                                                                                                                                                                          |
-| `host_permissions` _(17 domain terbatas)_ | Dibatasi strictly hanya untuk domain layanan publik yang diperlukan: API cuaca & geocoding (`api.open-meteo.com`, `geocoding-api.open-meteo.com`, `wttr.in`), reverse-geocoding & fallback GeoIP (`api.bigdatacloud.net`, `nominatim.openstreetmap.org`, `get.geojs.io`, `ipinfo.io`, `freeipapi.com`, `ipapi.co`), saran pencarian (`suggestqueries.google.com`), dan penarikan ikon situs (`www.google.com`, `*.gstatic.com`, `icons.duckduckgo.com`, `logo.clearbit.com`, `unavatar.io`, `icon.horse`, `ui-avatars.com`). |
+| Izin / Akses                              | Tujuan Fungsional & Batasan                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| :---------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `storage`                                 | Menyimpan pengaturan, tingkat blur kartu, mode ringan, daftar pintasan, grup kategori, catatan, dan metadata pembaruan ekstensi secara lokal di perangkat Anda.                                                                                                                                                                                                                                                                                                                                                         |
+| `geolocation`                             | Opsional & senyap (_tidak memunculkan pop-up paksa_). Hanya membaca koordinat kasar saat izin perangkat sudah aktif dan mode lokasi otomatis dipilih untuk menampilkan cuaca lokal.                                                                                                                                                                                                                                                                                                                                     |
+| `host_permissions` _(17 domain terbatas)_ | Dibatasi hanya untuk domain layanan publik yang diperlukan: prakiraan cuaca & geocoding (`api.open-meteo.com`, `geocoding-api.open-meteo.com`, `wttr.in`), reverse-geocoding & opsi wilayah (`api.bigdatacloud.net`, `nominatim.openstreetmap.org`, `get.geojs.io`, `ipinfo.io`, `freeipapi.com`, `ipapi.co`), saran pencarian (`suggestqueries.google.com`), dan penarikan ikon situs (`www.google.com`, `*.gstatic.com`, `icons.duckduckgo.com`, `logo.clearbit.com`, `unavatar.io`, `icon.horse`, `ui-avatars.com`). |
 
 ---
 
 ## Spesifikasi & Kompatibilitas
 
-| Aspek                | Detail                                                                                                                                                 |
-| :------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Platform**         | Google Chrome & peramban berbasis Chromium (Edge, Brave, Opera, Vivaldi, Arc)                                                                          |
-| **Standar Ekstensi** | Manifest V3 (tanpa _remote code execution_)                                                                                                            |
-| **Versi Saat Ini**   | `2027.1.1.3` (CalVer)                                                                                                                                  |
-| **Pembaruan**        | Otomatis melalui Chrome Web Store & Service Worker MV3 cerdas (menunda restart jika pengguna sedang aktif mengetik, membuka modal, atau memutar musik) |
-| **Dukungan Bahasa**  | Bahasa Indonesia (`id`) & English (`en`)                                                                                                               |
-| **Siap Offline**     | Ya — UI inti, ikon Base64, catatan, wallpaper lokal `IndexedDB`, serta synthesizer musik ambient Web Audio tetap berfungsi saat offline                |
+| Aspek                | Detail                                                                                                                                           |
+| :------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Platform**         | Google Chrome & peramban berbasis Chromium (Desktop, Tablet/iPad & Mobile yang mendukung ekstensi)                                               |
+| **Standar Ekstensi** | Manifest V3 (tanpa _remote code execution_)                                                                                                      |
+| **Versi Saat Ini**   | `2027.1.1.3` (CalVer)                                                                                                                            |
+| **Pembaruan**        | Otomatis melalui Chrome Web Store & Service Worker MV3 cerdas                                                                                    |
+| **Dukungan Bahasa**  | Bahasa Indonesia (`id`) & English (`en`) — **618 kunci terjemahan**                                                                              |
+| **Siap Offline**     | Ya — UI inti, ikon tersimpan lokal, catatan, wallpaper lokal `IndexedDB`, serta synthesizer musik ambient Web Audio tetap berfungsi saat offline |
 
 ---
 
@@ -297,7 +308,7 @@ Tekan <kbd>S</kbd> atau klik ikon roda gigi untuk membuka panel **Pengaturan Ely
 1. Buka halaman resmi **[Elyxora Tap di Chrome Web Store](https://chromewebstore.google.com/detail/kapgkenmloaeddlghjjgnapoegmhmkdf)**.
 2. Klik **Tambahkan ke Chrome** (_Add to Chrome_) dan konfirmasi pemasangan.
 3. Buka **Tab Baru** (_New Tab_), lalu masukkan nama panggilan Anda pada dialog Onboarding awal (atau pilih _Lewati untuk sekarang_).
-4. Mulai tambahkan situs favorit dengan tombol <kbd>N</kbd>, atau tekan <kbd>S</kbd> untuk menata tema, Top Bar, jam, wallpaper, dan pemutar musik Lo-Fi sesuai selera Anda.
+4. Mulai tambahkan situs favorit dengan tombol <kbd>N</kbd>, atau tekan <kbd>S</kbd> untuk menata tema, aksen warna RGB, Top Bar, jam, wallpaper, dan pemutar musik Lo-Fi sesuai selera Anda.
 
 ---
 
@@ -308,9 +319,9 @@ Setiap masukan dari pengguna sangat membantu pengembangan **Elyxora Tap** agar s
 - **Laporan Bug & Usulan Fitur:** Silakan sampaikan langsung melalui kolom **Dukungan (_Support_)** di halaman resmi **[Chrome Web Store Elyxora Tap](https://chromewebstore.google.com/detail/kapgkenmloaeddlghjjgnapoegmhmkdf)**.
 - **Informasi yang Disarankan Saat Melapor:**
   1. **Versi Ekstensi** _(tertera pada tab Pengaturan → **Backup & Data**)_ dan nama/versi peramban.
-  2. **Deskripsi & Langkah Kejadian** _(apa yang diklik/diubah serta tampilan yang muncul)_.
+  2. **Jenis Perangkat** _(Desktop, Tablet, atau Mobile)_ serta **Deskripsi & Langkah Kejadian**.
   3. **Tangkapan Layar** bila berkaitan dengan tata letak visual atau pesan di konsol.
-  4. _Catatan keamanan:_ Hindari melampirkan file ekspor backup `.json` secara utuh di laporan publik apabila berisi daftar situs atau catatan pribadi Anda.
+  4. _Catatan keamanan:_ Hindari melampirkan file cadangan secara utuh di laporan publik apabila berisi daftar situs atau catatan pribadi Anda.
 
 ---
 
@@ -323,6 +334,6 @@ Setiap masukan dari pengguna sangat membantu pengembangan **Elyxora Tap** agar s
 
 <div align="center">
 
-<sub>Hak Cipta © 2026 <strong>Elyxora Tap</strong> — Seluruh Hak Dilindungi (<em>All Rights Reserved</em>)</sub>
+<sub>Hak Cipta © 2026–2027 <strong>Elyxora Tap</strong> — Seluruh Hak Dilindungi (<em>All Rights Reserved</em>)</sub>
 
 </div>
