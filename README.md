@@ -13,12 +13,12 @@
 [![Bahasa](https://img.shields.io/badge/Bahasa-ID%20%26%20EN-6366F1?style=for-the-badge)](#10-pengalaman-dwibahasa-profil--tema-adaptif)
 
 <p>
-  <a href="https://www.youtube.com/watch?v=K8CJ6LSZ_EE">
+  <a href="https://youtu.be/eVs87dcvn0c">
     <img src="https://i.ibb.co/hJYDs9Mf/promo-marquee-1400x560.png" alt="Pratinjau Utama Studio Tab Baru Elyxora Tap — Tonton Video Promo di YouTube" width="100%" />
   </a>
 </p>
 
-**[▶ Tonton Video Promo Resmi di YouTube](https://www.youtube.com/watch?v=K8CJ6LSZ_EE)** · **[Pasang Elyxora Tap Gratis di Chrome Web Store →](https://chromewebstore.google.com/detail/kapgkenmloaeddlghjjgnapoegmhmkdf)**
+**[▶ Tonton Video Promo Resmi di YouTube](https://youtu.be/eVs87dcvn0c)** · **[Pasang Elyxora Tap Gratis di Chrome Web Store →](https://chromewebstore.google.com/detail/kapgkenmloaeddlghjjgnapoegmhmkdf)**
 
 </div>
 
